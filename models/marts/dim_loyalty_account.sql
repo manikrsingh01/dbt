@@ -1,0 +1,1 @@
+select * from cortex_transactions.adl.dim_loyalty_account

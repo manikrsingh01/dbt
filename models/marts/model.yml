@@ -1,0 +1,6 @@
+version: 2
+
+models:
+  - name: t_agg
+    description: "Aggregated transactions model built from cortex_transactions.adl.t_agg"
+

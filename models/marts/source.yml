@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: cortex_transactions
+    database: cortex_transactions
+    schema: adl
+    description: "Source tables for Cortex Transactions data."
+
+    tables:
+      - name: t_agg
+        description: "Aggregated transactions table"
